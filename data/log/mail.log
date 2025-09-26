@@ -1,0 +1,1090 @@
+[2025-07-03 02:44:44,968] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:44:43.497011: Response status "OK" expected, but "NO" received. Data: [b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)']
+[2025-07-03 02:44:44,970] [ERROR] [paperless_mail] Mail account 2025-07-03T02:44:43.497011 test failed: Error while authenticating account 2025-07-03T02:44:43.497011
+[2025-07-03 02:44:51,727] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:44:49.930560: [AUTHENTICATIONFAILED] Invalid credentials (Failure)
+[2025-07-03 02:44:51,727] [ERROR] [paperless_mail] Mail account 2025-07-03T02:44:49.930560 test failed: Error while authenticating account 2025-07-03T02:44:49.930560
+[2025-07-03 02:45:01,865] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:44:59.816480: Response status "OK" expected, but "NO" received. Data: [b'[ALERT] Application-specific password required: https://support.google.com/accounts/answer/185833 (Failure)']
+[2025-07-03 02:45:01,865] [ERROR] [paperless_mail] Mail account 2025-07-03T02:44:59.816480 test failed: Error while authenticating account 2025-07-03T02:44:59.816480
+[2025-07-03 02:45:37,545] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:45:34.732331: Response status "OK" expected, but "NO" received. Data: [b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)']
+[2025-07-03 02:45:37,546] [ERROR] [paperless_mail] Mail account 2025-07-03T02:45:34.732331 test failed: Error while authenticating account 2025-07-03T02:45:34.732331
+[2025-07-03 02:45:42,991] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:45:41.616566: [AUTHENTICATIONFAILED] Invalid credentials (Failure)
+[2025-07-03 02:45:42,992] [ERROR] [paperless_mail] Mail account 2025-07-03T02:45:41.616566 test failed: Error while authenticating account 2025-07-03T02:45:41.616566
+[2025-07-03 02:46:11,505] [ERROR] [paperless_mail] Error while authenticating account 2025-07-03T02:46:09.144056: [AUTHENTICATIONFAILED] Invalid credentials (Failure)
+[2025-07-03 02:46:11,506] [ERROR] [paperless_mail] Mail account 2025-07-03T02:46:09.144056 test failed: Error while authenticating account 2025-07-03T02:46:09.144056
+[2025-07-03 03:08:47,124] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:08:47,125] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:08:47,610] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:08:47,610] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:08:48,498] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:08:48,499] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:08:48,831] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:08:49,741] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processing mail RPA Challenge from atikarestirhmd@gmail.com with 1 attachment(s)
+[2025-07-03 03:08:49,755] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Skipping attachment challenge.xlsx since guessed mime type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet is not supported by paperless
+[2025-07-03 03:08:49,764] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processing mail Fwd: Invoice from bhp.csi.presales@gmail.com with 1 attachment(s)
+[2025-07-03 03:08:49,766] [INFO] [paperless_mail] Rule Mira Setiawan.Add path: Consuming attachment InvoiceSimple-PDF-Template.pdf from mail Fwd: Invoice from bhp.csi.presales@gmail.com
+[2025-07-03 03:08:49,795] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 3 matching mail(s)
+[2025-07-03 03:10:00,022] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:10:00,023] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:10:00,462] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:10:00,462] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:10:01,297] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:10:01,298] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:10:01,542] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:10:02,529] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 03:10:02,529] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 03:20:00,107] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:20:00,109] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:20:00,903] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:20:00,904] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:20:01,828] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:20:01,831] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:20:02,132] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:20:02,848] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 03:20:02,848] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 03:30:00,102] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:30:00,104] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:30:01,171] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:30:01,172] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:30:02,103] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:30:02,109] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:30:02,401] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:30:03,166] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 03:30:03,167] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 03:40:00,097] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:40:00,098] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:40:00,895] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:40:00,896] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:40:01,827] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:40:01,832] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:40:02,127] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:40:02,901] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 03:40:02,901] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 03:50:00,082] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 03:50:00,083] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 03:50:00,858] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 03:50:00,859] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 03:50:01,785] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 03:50:01,788] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 03:50:02,088] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 03:50:02,830] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 03:50:02,830] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 04:00:04,691] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 04:00:04,699] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 04:00:05,423] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 04:00:05,423] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 04:00:06,297] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 04:00:06,299] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 04:00:06,539] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 04:00:07,286] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 04:00:07,287] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 04:10:02,112] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 04:10:02,132] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 04:10:02,942] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 04:10:02,942] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 04:10:03,658] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 04:10:03,670] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 04:10:03,919] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 04:10:04,569] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 04:10:04,570] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 04:20:00,055] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 04:20:00,056] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 04:20:00,549] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 04:20:00,549] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 04:20:01,414] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 04:20:01,416] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 04:20:01,658] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 04:20:02,331] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 04:20:02,332] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 04:30:00,141] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 04:30:00,142] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 04:30:00,694] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 04:30:00,695] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 04:30:01,529] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 04:30:01,531] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 04:30:01,772] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 04:30:02,440] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 04:30:02,440] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 04:40:00,065] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 04:40:00,066] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 04:40:00,564] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 04:40:00,565] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 04:40:01,507] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 04:40:01,508] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 04:40:01,747] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 04:40:02,418] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 04:40:02,418] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 05:57:11,310] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 05:57:11,311] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 05:57:11,784] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 05:57:11,784] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 05:57:12,642] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 05:57:12,645] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 05:57:12,877] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 05:57:13,582] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 05:57:13,582] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 06:00:00,028] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 06:00:00,029] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 06:00:00,462] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 06:00:00,462] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 06:00:01,441] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 06:00:01,442] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 06:00:01,684] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 06:00:02,354] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 06:00:02,354] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 06:10:00,027] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 06:10:00,028] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 06:10:00,507] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 06:10:00,507] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 06:10:01,091] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 06:10:01,093] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 06:10:01,333] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 06:10:02,077] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 06:10:02,078] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 06:20:00,023] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 06:20:00,023] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 06:20:00,494] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 06:20:00,494] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 06:20:01,302] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 06:20:01,303] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 06:20:01,539] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 06:20:02,303] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 06:20:02,303] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:07:55,433] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:07:55,435] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:07:56,350] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:07:56,351] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:07:57,228] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:07:57,231] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:07:57,566] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:07:58,567] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:07:58,567] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:10:00,108] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:10:00,109] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:10:00,661] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:10:00,661] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:10:01,460] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:10:01,465] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:10:01,795] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:10:02,995] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:10:02,996] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:10:40,344] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:10:40,345] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:10:40,840] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:10:40,841] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:10:41,730] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:10:41,732] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:10:41,962] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:10:43,172] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:10:43,173] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:11:20,031] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:11:20,032] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:11:20,545] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:11:20,546] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:11:21,386] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:11:21,391] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:11:21,632] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:11:22,421] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:11:22,426] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:11:22,426] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:15:56,273] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:15:56,274] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:15:56,859] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:15:56,860] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:15:57,640] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:15:57,642] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:15:57,970] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:15:58,834] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:15:58,841] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:15:58,848] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processing mail Data from atika.rahmanda@berca.co.id with 1 attachment(s)
+[2025-07-03 08:15:58,856] [INFO] [paperless_mail] Rule Mira Setiawan.Add path: Consuming attachment invoice-0-4.pdf from mail Data from atika.rahmanda@berca.co.id
+[2025-07-03 08:15:58,957] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-07-03 08:20:00,023] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:20:00,024] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:20:00,526] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:20:00,527] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:20:01,172] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:20:01,173] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:20:01,411] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:20:02,291] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:20:02,293] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:20:02,293] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:30:00,107] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:30:00,108] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:30:00,697] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:30:00,698] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:30:01,506] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:30:01,509] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:30:01,742] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:30:02,812] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:30:02,816] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:30:02,817] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:40:00,130] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:40:00,132] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:40:00,643] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:40:00,643] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:40:01,605] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:40:01,610] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:40:01,860] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:40:02,699] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:40:02,704] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:40:02,704] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 08:50:00,114] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 08:50:00,117] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 08:50:00,605] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 08:50:00,606] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 08:50:01,577] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 08:50:01,580] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 08:50:01,883] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 08:50:02,796] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 08:50:02,807] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 08:50:02,808] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:00:00,117] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:00:00,119] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:00:00,809] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:00:00,810] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:00:01,705] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:00:01,709] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:00:01,951] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:00:02,868] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:00:02,874] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:00:02,874] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:10:00,094] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:10:00,096] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:10:00,790] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:10:00,791] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:10:01,813] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:10:01,819] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:10:02,117] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:10:03,091] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:10:03,095] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:10:03,095] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:20:00,035] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:20:00,036] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:20:00,506] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:20:00,506] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:20:01,337] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:20:01,338] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:20:01,594] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:20:02,469] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:20:02,471] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:20:02,471] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:30:00,089] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:30:00,091] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:30:00,813] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:30:00,814] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:30:01,698] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:30:01,704] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:30:01,946] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:30:02,849] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:30:02,856] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:30:02,856] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:37:55,821] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:37:55,821] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:37:56,974] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:37:56,975] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:37:57,564] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:37:57,568] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:37:57,844] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:37:58,923] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:37:58,936] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:37:58,936] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:39:00,525] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:39:00,526] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:39:01,180] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:39:01,181] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:39:02,108] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:39:02,115] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:39:02,411] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:39:03,277] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:39:03,289] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:39:03,305] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processing mail Data Invoice from atika.rahmanda@berca.co.id with 1 attachment(s)
+[2025-07-03 09:39:03,326] [INFO] [paperless_mail] Rule Mira Setiawan.Add path: Consuming attachment invoice-8-2.pdf from mail Data Invoice from atika.rahmanda@berca.co.id
+[2025-07-03 09:39:03,470] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-07-03 09:39:20,330] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:39:20,332] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:39:20,870] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:39:20,871] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:39:21,872] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:39:21,876] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:39:22,117] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:39:22,990] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:39:23,002] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:39:23,002] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:40:00,053] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:40:00,054] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:40:00,779] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:40:00,779] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:40:01,702] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:40:01,707] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:40:02,008] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:40:02,940] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:40:02,949] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:40:02,949] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 09:50:00,125] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 09:50:00,126] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 09:50:01,522] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 09:50:01,523] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 09:50:02,587] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 09:50:02,591] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 09:50:02,891] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 09:50:04,016] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 09:50:04,023] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 09:50:04,024] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-07-03 10:00:00,072] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-07-03 10:00:00,073] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-07-03 10:00:00,620] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-07-03 10:00:00,620] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-07-03 10:00:01,629] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-07-03 10:00:01,633] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-07-03 10:00:01,871] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 2-Jul-2025 UNSEEN)
+[2025-07-03 10:00:02,761] [DEBUG] [paperless_mail] Skipping mail '95' subject 'RPA Challenge' from 'atikarestirhmd@gmail.com', already processed.
+[2025-07-03 10:00:02,772] [DEBUG] [paperless_mail] Skipping mail '96' subject 'Fwd: Invoice' from 'bhp.csi.presales@gmail.com', already processed.
+[2025-07-03 10:00:02,772] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 02:22:48,963] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 02:22:48,967] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 02:23:01,488] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 02:23:01,488] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 02:23:13,039] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 02:23:13,043] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 02:23:14,053] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 02:25:23,014] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 02:30:43,523] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 02:30:43,528] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 02:30:44,392] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 02:30:44,392] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 02:30:45,317] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 02:30:45,322] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 02:30:45,620] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 02:30:46,559] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 03:24:50,425] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 03:24:50,434] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 03:24:51,285] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 03:24:51,285] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 03:24:52,141] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 03:24:52,146] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 03:24:52,581] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 03:24:53,486] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 03:32:42,929] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 03:32:42,931] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 03:32:43,616] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 03:32:43,616] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 03:32:44,543] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 03:32:44,546] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 03:32:44,848] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 03:32:45,769] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 03:40:00,121] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 03:40:00,124] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 03:40:00,702] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 03:40:00,702] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 03:40:01,468] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 03:40:01,473] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 03:40:01,717] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 03:40:02,452] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 03:50:00,343] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 03:50:00,355] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 03:50:01,086] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 03:50:01,086] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 03:50:02,042] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 03:50:02,053] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 03:50:02,293] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 03:50:03,135] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 04:00:00,913] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:00:00,915] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:00:01,659] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 04:00:01,660] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 04:00:02,585] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 04:00:02,587] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 04:00:02,891] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 04:00:03,840] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 04:10:00,057] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:10:00,058] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:10:00,565] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 04:10:00,565] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 04:10:01,149] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 04:10:01,151] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 04:10:01,386] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 04:10:02,160] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 04:20:00,077] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:20:00,078] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:24:45,194] [ERROR] [paperless_mail] Error while retrieving mailbox Mira Setiawan: [Errno 110] Connection timed out
+[2025-09-24 04:30:00,091] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:30:00,091] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:30:00,580] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 04:30:00,580] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 04:30:11,376] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 04:30:11,378] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 04:30:12,169] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 04:30:14,684] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 04:40:00,069] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:40:00,069] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:40:00,548] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 04:40:00,548] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 04:40:01,381] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 04:40:01,383] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 04:40:01,618] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 04:40:02,366] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 04:50:00,073] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 04:50:00,073] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 04:50:09,414] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 04:50:09,415] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 04:50:15,622] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 04:50:15,625] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 04:50:18,606] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 04:50:23,055] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:00:00,070] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:00:00,071] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:00:00,537] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:00:00,538] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:00:01,354] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:00:01,356] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:00:01,594] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:00:02,364] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:10:00,055] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:10:00,056] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:10:00,581] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:10:00,581] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:10:01,202] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:10:01,205] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:10:01,445] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:10:02,356] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:20:00,077] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:20:00,077] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:20:00,562] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:20:00,562] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:20:01,210] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:20:01,213] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:20:01,450] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:20:02,287] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:30:00,028] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:30:00,029] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:30:00,519] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:30:00,520] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:30:01,350] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:30:01,353] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:30:01,592] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:30:02,484] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:40:00,072] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:40:00,073] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:40:00,557] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:40:00,557] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:40:01,217] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:40:01,219] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:40:01,456] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:40:02,221] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 05:50:00,026] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 05:50:00,026] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 05:50:00,558] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 05:50:00,559] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 05:50:01,157] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 05:50:01,159] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 05:50:01,410] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 05:50:02,197] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:00:00,030] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:00:00,030] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:00:00,544] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:00:00,544] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:00:01,198] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:00:01,200] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:00:01,465] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:00:02,269] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:10:00,092] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:10:00,093] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:10:00,634] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:10:00,635] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:10:01,342] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:10:01,343] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:10:01,597] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:10:02,537] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:20:00,061] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:20:00,061] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:20:00,576] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:20:00,577] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:20:01,176] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:20:01,177] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:20:01,411] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:20:02,185] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:30:00,066] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:30:00,066] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:30:00,599] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:30:00,599] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:30:01,774] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:30:01,777] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:30:02,012] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:30:02,731] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:40:00,059] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:40:00,060] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:40:00,567] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:40:00,567] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:40:01,224] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:40:01,225] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:40:01,464] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:40:02,402] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 06:59:55,925] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 06:59:55,927] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 06:59:56,418] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 06:59:56,418] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 06:59:57,327] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 06:59:57,329] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 06:59:57,643] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 06:59:58,470] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:00:00,030] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:00:00,030] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:00:00,477] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:00:00,477] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:00:01,225] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:00:01,226] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:00:01,462] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:00:02,201] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:10:00,031] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:10:00,032] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:10:00,538] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:10:00,538] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:10:01,222] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:10:01,224] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:10:01,512] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:10:02,359] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:20:00,045] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:20:00,045] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:20:00,523] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:20:00,523] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:20:01,444] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:20:01,446] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:20:01,686] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:20:02,505] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:30:00,236] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:30:00,242] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:30:00,957] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:30:00,958] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:30:01,749] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:30:01,770] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:30:02,030] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:30:02,798] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:40:00,126] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:40:00,129] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:40:00,637] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:40:00,637] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:40:01,471] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:40:01,472] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:40:01,705] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:40:02,558] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 07:50:00,237] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 07:50:00,246] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 07:50:01,195] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 07:50:01,195] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 07:50:01,883] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 07:50:01,896] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 07:50:02,138] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 07:50:02,965] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 08:00:00,374] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 08:00:00,387] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 08:00:01,076] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 08:00:01,076] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 08:00:02,539] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 08:00:02,545] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 08:00:02,962] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 08:00:03,932] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 08:10:00,064] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 08:10:00,067] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 08:10:00,544] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 08:10:00,544] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 08:10:01,347] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 08:10:01,349] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 08:10:01,584] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 08:10:02,514] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 08:20:00,121] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 08:20:00,124] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 08:20:00,619] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 08:20:00,619] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 08:20:01,480] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 08:20:01,482] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 08:20:01,737] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 08:20:02,471] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 08:53:37,218] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 08:53:37,219] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 08:53:38,097] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 08:53:38,098] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 08:53:38,994] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 08:53:38,998] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 08:53:39,326] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 08:53:40,136] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:00:00,164] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:00:00,169] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:00:00,987] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:00:00,991] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:00:01,798] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:00:01,815] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:00:02,054] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:00:02,796] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:10:00,095] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:10:00,097] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:10:00,686] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:10:00,686] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:10:01,332] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:10:01,337] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:10:01,571] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:10:02,468] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:20:00,160] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:20:00,162] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:20:01,228] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:20:01,228] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:20:01,993] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:20:01,999] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:20:02,312] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:20:03,548] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:30:25,125] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:30:25,128] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:30:25,745] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:30:25,745] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:30:26,799] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:30:26,801] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:30:27,407] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:30:28,732] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:40:00,097] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:40:00,099] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:40:00,951] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:40:00,951] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:40:01,850] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:40:01,853] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:40:02,181] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:40:03,222] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 09:50:00,181] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 09:50:00,183] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 09:50:00,913] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 09:50:00,914] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 09:50:01,791] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 09:50:01,795] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 09:50:02,144] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 09:50:03,033] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:00:00,178] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:00:00,182] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:00:01,200] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:00:01,201] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:00:02,128] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:00:02,131] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:00:02,432] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:00:03,290] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:10:00,129] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:10:00,131] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:10:00,841] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:10:00,841] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:10:01,769] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:10:01,775] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:10:02,071] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:10:03,436] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:20:00,108] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:20:00,110] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:20:00,805] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:20:00,805] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:20:01,701] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:20:01,706] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:20:01,948] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:20:02,914] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:30:00,137] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:30:00,139] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:30:00,791] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:30:00,791] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:30:01,707] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:30:01,713] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:30:01,956] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:30:02,976] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:40:00,165] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:40:00,169] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:40:00,785] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:40:00,785] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:40:02,587] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:40:02,590] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:40:03,140] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:40:04,086] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 10:50:00,135] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 10:50:00,136] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 10:50:01,060] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 10:50:01,061] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 10:50:02,330] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 10:50:02,334] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 10:50:02,773] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 10:50:03,803] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 14:38:12,513] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 14:38:12,522] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 14:38:13,265] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 14:38:13,265] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 14:38:14,105] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 14:38:14,110] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 14:38:14,394] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 14:38:15,336] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 14:40:00,460] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 14:40:00,466] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 14:40:01,517] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 14:40:01,518] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 14:40:02,241] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 14:40:02,255] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 14:40:02,753] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 14:40:03,575] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-24 14:50:00,100] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 14:50:00,101] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 14:50:00,539] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 14:50:00,539] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 14:50:01,580] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 14:50:01,582] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 14:50:01,816] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 14:50:02,662] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:00:00,102] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:00:00,103] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:00:01,045] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:00:01,045] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:00:01,930] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:00:01,932] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:00:02,164] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:00:03,218] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:10:00,033] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:10:00,034] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:10:00,499] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:10:00,499] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:10:01,292] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:10:01,294] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:10:01,525] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:10:02,422] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:20:00,143] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:20:00,146] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:20:00,658] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:20:00,658] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:20:01,724] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:20:01,732] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:20:01,982] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:20:02,928] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:30:01,295] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:30:01,309] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:30:02,016] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:30:02,016] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:30:03,110] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:30:03,118] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:30:03,446] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:30:04,436] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:40:00,073] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:40:00,074] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:40:00,493] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:40:00,493] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:40:02,221] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:40:02,223] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:40:02,458] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:40:03,321] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 15:50:00,092] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 15:50:00,093] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 15:50:00,659] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 15:50:00,659] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 15:50:01,328] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 15:50:01,330] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 15:50:01,555] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 15:50:02,722] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 16:00:00,152] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 16:00:00,155] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 16:00:00,643] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 16:00:00,643] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 16:00:01,271] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 16:00:01,274] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 16:00:01,508] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 16:00:02,373] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 16:10:00,045] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 16:10:00,047] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 16:10:00,484] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 16:10:00,484] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 16:10:01,083] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 16:10:01,085] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 16:10:01,312] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 16:10:02,336] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-24 16:20:00,067] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-24 16:20:00,067] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-24 16:20:00,492] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-24 16:20:00,492] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-24 16:20:01,065] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-24 16:20:01,066] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-24 16:20:01,295] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 23-Sep-2025 UNSEEN)
+[2025-09-24 16:20:02,033] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-26 02:21:17,218] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 02:21:17,221] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 02:21:17,881] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 02:21:17,881] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 02:21:18,804] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 02:21:18,808] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 02:21:19,110] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 02:21:20,699] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 02:30:00,056] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 02:30:00,057] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 02:30:00,820] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 02:30:00,820] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 02:30:01,864] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 02:30:01,867] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 02:30:02,184] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 02:30:03,287] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 02:40:00,094] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 02:40:00,095] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 02:40:01,073] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 02:40:01,073] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 02:40:02,333] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 02:40:02,337] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 02:40:02,633] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 02:40:03,776] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processing mail DMS from atikarestirhmd@gmail.com with 1 attachment(s)
+[2025-09-26 02:40:03,784] [INFO] [paperless_mail] Rule Mira Setiawan.Add path: Consuming attachment WhatsApp Image 2025-09-24 at 2.33.03 PM.jpeg from mail DMS from atikarestirhmd@gmail.com
+[2025-09-26 02:40:03,910] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 2 matching mail(s)
+[2025-09-26 02:50:00,073] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 02:50:00,075] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 02:50:00,714] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 02:50:00,714] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 02:50:01,675] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 02:50:01,679] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 02:50:01,979] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 02:50:03,200] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 03:00:00,057] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 03:00:00,059] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 03:00:00,593] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 03:00:00,593] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 03:00:01,170] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 03:00:01,172] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 03:00:01,423] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 03:00:02,185] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 03:10:00,052] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 03:10:00,052] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 03:10:00,660] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 03:10:00,660] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 03:10:01,541] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 03:10:01,542] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 03:10:01,871] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 03:10:02,934] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 03:20:00,074] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 03:20:00,074] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 03:20:00,654] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 03:20:00,654] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 03:20:01,478] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 03:20:01,480] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 03:20:01,725] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 03:20:02,474] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 03:30:00,069] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 03:30:00,072] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 03:30:00,615] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 03:30:00,615] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 03:30:01,251] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 03:30:01,258] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 03:30:01,496] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 03:30:02,277] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 03:40:00,089] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 03:40:00,090] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 03:40:01,191] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 03:40:01,192] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 03:40:02,418] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 03:40:02,423] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 03:40:02,718] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 03:40:03,504] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 04:27:24,719] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 04:27:24,726] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 04:27:27,504] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 04:27:27,505] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 04:27:28,390] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 04:27:28,395] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 04:27:28,650] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 04:27:29,475] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 04:30:00,065] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 04:30:00,066] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 04:30:00,973] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 04:30:00,973] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 04:30:01,924] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 04:30:01,928] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 04:30:02,186] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 04:30:03,042] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 04:40:00,072] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 04:40:00,073] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 04:40:00,937] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 04:40:00,938] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 04:40:01,843] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 04:40:01,847] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 04:40:02,195] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 04:40:03,134] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 04:50:00,089] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 04:50:00,091] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 04:50:01,122] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 04:50:01,123] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 04:50:02,156] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 04:50:02,160] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 04:50:02,458] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 04:50:03,370] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:00:00,153] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:00:00,156] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:00:00,781] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:00:00,782] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:00:01,508] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:00:01,512] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:00:01,745] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:00:02,601] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:10:00,058] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:10:00,061] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:10:00,854] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:10:00,855] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:10:01,776] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:10:01,780] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:10:02,080] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:10:03,070] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:20:00,167] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:20:00,169] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:20:00,787] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:20:00,787] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:20:01,434] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:20:01,437] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:20:01,736] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:20:02,528] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:30:00,126] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:30:00,127] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:30:00,975] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:30:00,975] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:30:01,691] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:30:01,695] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:30:02,006] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:30:03,642] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:40:00,122] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:40:00,123] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:40:01,047] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:40:01,048] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:40:01,973] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:40:01,977] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:40:02,276] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:40:03,071] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 05:50:00,125] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 05:50:00,126] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 05:50:00,707] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 05:50:00,708] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 05:50:01,938] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 05:50:01,941] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 05:50:02,241] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 05:50:03,737] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:00:00,105] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:00:00,106] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:00:00,857] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:00:00,858] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:00:01,853] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:00:01,858] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:00:02,204] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:00:03,023] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:10:00,091] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:10:00,092] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:10:00,937] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:10:00,937] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:10:01,811] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:10:01,815] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:10:02,168] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:10:02,962] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:20:00,083] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:20:00,084] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:20:00,902] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:20:00,902] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:20:01,826] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:20:01,829] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:20:02,131] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:20:02,944] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:30:00,093] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:30:00,094] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:30:00,798] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:30:00,798] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:30:01,791] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:30:01,797] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:30:02,070] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:30:03,134] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:40:00,063] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:40:00,063] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:40:00,649] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:40:00,649] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:40:01,266] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:40:01,272] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:40:01,753] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:40:02,918] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 06:50:00,061] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 06:50:00,063] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 06:50:00,796] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 06:50:00,796] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 06:50:01,719] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 06:50:01,723] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 06:50:02,332] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 06:50:03,176] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:00:00,055] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:00:00,055] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:00:01,065] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:00:01,066] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:00:01,993] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:00:01,997] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:00:02,294] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:00:03,105] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:13:08,880] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:13:08,881] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:13:09,415] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:13:09,416] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:13:10,484] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:13:10,485] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:13:10,791] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:13:12,024] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:20:00,067] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:20:00,071] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:20:00,681] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:20:00,681] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:20:01,523] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:20:01,526] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:20:01,773] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:20:02,772] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:30:00,063] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:30:00,063] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:30:01,024] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:30:01,025] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:30:01,953] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:30:01,954] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:30:02,255] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:30:03,170] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:40:00,068] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:40:00,068] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:40:00,991] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:40:00,991] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:40:01,912] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:40:01,914] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:40:02,218] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:40:03,144] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 07:50:08,791] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 07:50:08,791] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 07:50:09,427] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 07:50:09,427] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 07:50:10,480] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 07:50:10,482] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 07:50:10,785] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 07:50:12,011] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 08:00:00,182] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 08:00:00,184] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 08:00:00,737] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 08:00:00,738] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 08:00:01,342] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 08:00:01,345] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 08:00:01,576] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 08:00:02,260] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 08:10:00,104] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 08:10:00,106] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 08:10:00,846] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 08:10:00,846] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 08:10:01,666] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 08:10:01,670] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 08:10:02,041] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 08:10:02,845] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 08:20:00,065] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 08:20:00,066] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 08:20:00,775] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 08:20:00,776] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 08:20:01,394] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 08:20:01,400] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 08:20:01,636] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 08:20:02,360] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 08:30:00,090] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 08:30:00,091] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 08:30:00,606] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 08:30:00,607] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 08:30:01,357] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 08:30:01,361] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 08:30:01,595] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 08:30:02,524] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
+[2025-09-26 08:40:00,026] [DEBUG] [paperless_mail] Skipping mail preprocessor MailMessageDecryptor
+[2025-09-26 08:40:00,027] [DEBUG] [paperless_mail] Processing mail account Mira Setiawan
+[2025-09-26 08:40:00,552] [DEBUG] [paperless_mail] GMAIL Label Support: True
+[2025-09-26 08:40:00,552] [DEBUG] [paperless_mail] AUTH=PLAIN Support: True
+[2025-09-26 08:40:01,442] [DEBUG] [paperless_mail] Account Mira Setiawan: Processing 1 rule(s)
+[2025-09-26 08:40:01,444] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Selecting folder INBOX
+[2025-09-26 08:40:01,685] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Searching folder with criteria (SINCE 25-Sep-2025 UNSEEN)
+[2025-09-26 08:40:02,596] [DEBUG] [paperless_mail] Rule Mira Setiawan.Add path: Processed 1 matching mail(s)
